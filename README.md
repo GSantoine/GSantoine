@@ -24,11 +24,6 @@
       <a href="#"><img alt="Nest" src="https://img.shields.io/badge/nestjs-%23E0234E.svg?logo=nestjs&logoColor=white&style=for-the-badge"></a>
     </p>
 
-  <h3>👨‍🎓&emsp;Currently Learning</h3>
-    <p>
-      <a href="#"><img alt="Numpy" src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"></a>
-    </p>
-
   <h3>Next to learn</h3>
     <p>
       <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"></a>
